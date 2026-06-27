@@ -34,7 +34,8 @@
 
 1. **先看** [`LESSONS.md`](LESSONS.md) — 六条铁律完整版 + 优化前后对比
 2. **复制** [`TEMPLATE.md`](TEMPLATE.md) — 任务下达六要素模板，下次给 AI 下任务直接套
-3. **浏览** [`pitfalls/`](pitfalls/) — 精选踩坑案例，搜到即避坑
+3. **语音用户** → [`VOICE-TO-XML.md`](VOICE-TO-XML.md) — 语音说不出尖括号？AI 自动帮你转
+4. **浏览** [`pitfalls/`](pitfalls/) — 精选踩坑案例，搜到即避坑
 
 ## 踩坑共享
 
